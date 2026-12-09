@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>this is dom class </h1>
+
+
+
+    <h2 id="head"> hello world this is js </h2>\
+
+    <!-- <p id="para"></p> -->
+    <button onclick="check()">click</button>
+    <button onclick="check2()">click</button>
+
+
+    <p class="para">hello</p>
+    <p class="para">hello</p>
+    <p class="para">hello</p>
+    <p class="para">hello</p>
+    <p class="para">hello</p>
+    <p class="para">hello</p>
+
+
+    <button onclick="check3()">click</button>
+
+    <script>
+
+
+        // document.getElementById("head").innerHTML="hello javascript"
+
+        // function check(){
+        //  head=document.getElementById("head")
+
+        // //  console.log(head)
+
+        // head.style.color="red"
+        // head.style.fontSize="70px"
+
+        // }
+
+
+
+        function check2() {
+            userName = "rohan@123"
+
+            if (userName != "rohan@h123") {
+                document.getElementById("para").innerHTML = "please enter the correct username"
+            } else {
+                document.getElementById("para").innerHTML = "login done "
+            }
+
+
+        }
+
+
+
+
+
+
+        
+        function check3(){
+         
+            para=document.getElementsByClassName("para")
+            // console.log(para[2].innerHTML)
+
+            // para[2].style.color="red"
+                
+
+
+            for(i=0;i<=para.length;i++){
+                para[i].style.color="red"
+                para[i].style.fontSize="30px"
+            }
+
+        
+        }
+
+
+
+
+        // document.getElementByTagName: 
+
+        
+
+    </script>
+</body>
+
+</html>
