@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <h1>this is dom class </h1>
+<!-- 
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZpxmlcSdSZpLws7x00xWNN6wyKW9O0uJriuytdYs0uA&s=10" alt="" id="image" style="height: 100px;width: 100px;">
+
+
+
+    <button onclick="changeImage()">clikc</button>
+    <button onclick="changeImage2()">clikc</button> -->
+
+
+
+
+    <input type="text" name="" id="name">
+    <input type="text" name="" id="name">
+    <input type="text" name="" id="name">
+    <input type="text" name="" id="name">
+    <input type="text" name="" id="name">
+
+
+    <button onclick="check()">check</button>
+
+
+
+    <script>
+
+
+ 
+
+// function changeImage(){
+
+//         document.getElementById("image").src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFPTpIL_1RmcKMz8ZD32pl0CSPwjMxJ0urHKEdCDRKXw&s=10"
+
+
+
+// }
+
+
+// function changeImage2(){
+//     // document.getElementById("image").src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZpxmlcSdSZpLws7x00xWNN6wyKW9O0uJriuytdYs0uA&s=10"
+
+
+
+
+//     document.getElementById("image").src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFNFkbHjTwkxaUTPviehnpnuaNhx21NBe4ItSlGvnBMQ&s=10"
+// }
+
+
+
+
+function check(){
+   name= document.getElementById("name").value 
+   email= document.getElementById("email").value 
+   password= document.getElementById("name").value 
+   phone= document.getElementById("name").value 
+   
+   
+   if(!name){
+       alert("name is required ")
+       return 
+    }
+    console.log(name)
+
+
+    if(name.length<=5){
+        alert("invalid name")
+    }
+
+}
+
+
+    </script>
+    
+</body>
+</html>
